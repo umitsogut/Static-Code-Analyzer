@@ -31,18 +31,6 @@ The analyzer checks for the following 12 types of code style issues:
 
 ## How to Run
 
-Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-Navigate to the project directory:
-
-```bash
-cd "Static Code Analyzer"
-```
-
 Run the analyzer against a single Python file:
 
 ```bash
