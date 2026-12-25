@@ -81,15 +81,3 @@ script.py: Line 2: S010 Argument name 'Name' should be snake_case
 script.py: Line 2: S012 Default argument value is mutable
 script.py: Line 3: S011 Variable 'VARIABLE' in function should be snake_case
 ```
-
-## Project Information
-
-**Platform:** JetBrains Academy (Hyperskill)  
-**Project:** Static Code Analyzer  
-**Language:** Python  
-**Difficulty:** Intermediate  
-**Stages:** 5/5
-
----
-
-This project was developed for educational purposes to practise Python programming and understand the fundamentals of static code analysis.
